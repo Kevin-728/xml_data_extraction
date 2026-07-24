@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<vizmap id="VizMap-20260707" documentVersion="3.0">
+  <visualStyle name="PFMEA">
+    <network>
+      <visualProperty name="NETWORK_BACKGROUND_PAINT" default="#FFFFFF" />
+    </network>
+    <node>
+      <dependency name="nodeSizeLocked" value="true" />
+      <dependency name="nodeCustomGraphicsSizeSync" value="true" />
+      <visualProperty name="NODE_FILL_COLOR" default="#808080">
+        <discreteMapping attributeName="node_class" attributeType="string">
+          <discreteMappingEntry attributeValue="se_root" value="#1F3864" />
+          <discreteMappingEntry attributeValue="se_station" value="#2E75B6" />
+          <discreteMappingEntry attributeValue="se_actor" value="#5B9BD5" />
+          <discreteMappingEntry attributeValue="function" value="#1D9E75" />
+          <discreteMappingEntry attributeValue="fault_effect" value="#C00000" />
+          <discreteMappingEntry attributeValue="fault_mode" value="#D85A30" />
+          <discreteMappingEntry attributeValue="fault_leaf" value="#E8916E" />
+          <discreteMappingEntry attributeValue="fault_orphan_leaf" value="#E8916E" />
+          <discreteMappingEntry attributeValue="action_prevention" value="#BA7517" />
+          <discreteMappingEntry attributeValue="action_detection" value="#F2C668" />
+          <discreteMappingEntry attributeValue="characteristic" value="#639922" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="NODE_SHAPE" default="ELLIPSE">
+        <discreteMapping attributeName="node_class" attributeType="string">
+          <discreteMappingEntry attributeValue="se_root" value="HEXAGON" />
+          <discreteMappingEntry attributeValue="se_station" value="RECTANGLE" />
+          <discreteMappingEntry attributeValue="se_actor" value="RECTANGLE" />
+          <discreteMappingEntry attributeValue="function" value="ELLIPSE" />
+          <discreteMappingEntry attributeValue="fault_effect" value="DIAMOND" />
+          <discreteMappingEntry attributeValue="fault_mode" value="DIAMOND" />
+          <discreteMappingEntry attributeValue="fault_leaf" value="DIAMOND" />
+          <discreteMappingEntry attributeValue="fault_orphan_leaf" value="DIAMOND" />
+          <discreteMappingEntry attributeValue="action_prevention" value="ROUND_RECTANGLE" />
+          <discreteMappingEntry attributeValue="action_detection" value="ROUND_RECTANGLE" />
+          <discreteMappingEntry attributeValue="characteristic" value="TRIANGLE" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="NODE_SIZE" default="28.0">
+        <discreteMapping attributeName="node_class" attributeType="string">
+          <discreteMappingEntry attributeValue="se_root" value="44.0" />
+          <discreteMappingEntry attributeValue="se_station" value="36.0" />
+          <discreteMappingEntry attributeValue="se_actor" value="26.0" />
+          <discreteMappingEntry attributeValue="function" value="22.0" />
+          <discreteMappingEntry attributeValue="fault_effect" value="38.0" />
+          <discreteMappingEntry attributeValue="fault_mode" value="28.0" />
+          <discreteMappingEntry attributeValue="fault_leaf" value="20.0" />
+          <discreteMappingEntry attributeValue="fault_orphan_leaf" value="20.0" />
+          <discreteMappingEntry attributeValue="action_prevention" value="20.0" />
+          <discreteMappingEntry attributeValue="action_detection" value="20.0" />
+          <discreteMappingEntry attributeValue="characteristic" value="22.0" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="NODE_BORDER_PAINT" default="#555555">
+        <discreteMapping attributeName="node_class" attributeType="string">
+          <discreteMappingEntry attributeValue="se_root" value="#0D1F3C" />
+          <discreteMappingEntry attributeValue="fault_orphan_leaf" value="#C00000" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="NODE_BORDER_WIDTH" default="1.0">
+        <discreteMapping attributeName="node_class" attributeType="string">
+          <discreteMappingEntry attributeValue="se_root" value="2.0" />
+          <discreteMappingEntry attributeValue="fault_orphan_leaf" value="2.5" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="NODE_LABEL" default="">
+        <passthrough attributeName="label" attributeType="string" />
+      </visualProperty>
+      <visualProperty name="NODE_LABEL_FONT_SIZE" default="9" />
+      <visualProperty name="NODE_LABEL_COLOR" default="#FFFFFF" />
+      <visualProperty name="NODE_BORDER_STROKE" default="SOLID" />
+      <visualProperty name="NODE_BORDER_TRANSPARENCY" default="255" />
+      <visualProperty name="NODE_TRANSPARENCY" default="255" />
+    </node>
+    <edge>
+      <dependency name="arrowColorMatchesEdge" value="true" />
+      <visualProperty name="EDGE_STROKE_UNSELECTED_PAINT" default="#AAAAAA">
+        <discreteMapping attributeName="interaction" attributeType="string">
+          <discreteMappingEntry attributeValue="se_decomposition" value="#2E75B6" />
+          <discreteMappingEntry attributeValue="has_function" value="#1D9E75" />
+          <discreteMappingEntry attributeValue="has_characteristic" value="#639922" />
+          <discreteMappingEntry attributeValue="fault_cause" value="#D85A30" />
+          <discreteMappingEntry attributeValue="fault_owner" value="#1D9E75" />
+          <discreteMappingEntry attributeValue="prevention_action" value="#BA7517" />
+          <discreteMappingEntry attributeValue="detection_action" value="#F2C668" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="EDGE_UNSELECTED_PAINT" default="#AAAAAA">
+        <discreteMapping attributeName="interaction" attributeType="string">
+          <discreteMappingEntry attributeValue="se_decomposition" value="#2E75B6" />
+          <discreteMappingEntry attributeValue="has_function" value="#1D9E75" />
+          <discreteMappingEntry attributeValue="has_characteristic" value="#639922" />
+          <discreteMappingEntry attributeValue="fault_cause" value="#D85A30" />
+          <discreteMappingEntry attributeValue="fault_owner" value="#1D9E75" />
+          <discreteMappingEntry attributeValue="prevention_action" value="#BA7517" />
+          <discreteMappingEntry attributeValue="detection_action" value="#F2C668" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="EDGE_WIDTH" default="1.0">
+        <discreteMapping attributeName="interaction" attributeType="string">
+          <discreteMappingEntry attributeValue="se_decomposition" value="1.5" />
+          <discreteMappingEntry attributeValue="fault_cause" value="1.5" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="EDGE_LINE_TYPE" default="SOLID">
+        <discreteMapping attributeName="interaction" attributeType="string">
+          <discreteMappingEntry attributeValue="has_function" value="LONG_DASH" />
+          <discreteMappingEntry attributeValue="has_characteristic" value="LONG_DASH" />
+          <discreteMappingEntry attributeValue="fault_owner" value="EQUAL_DASH" />
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="EDGE_TARGET_ARROW_SHAPE" default="DELTA" />
+      <visualProperty name="EDGE_SOURCE_ARROW_SHAPE" default="NONE" />
+      <visualProperty name="EDGE_TRANSPARENCY" default="160" />
+      <visualProperty name="EDGE_LABEL" default="" />
+    </edge>
+  </visualStyle>
+</vizmap>
